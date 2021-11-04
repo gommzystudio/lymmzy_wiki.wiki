@@ -4,6 +4,7 @@
   
 
 ### **[Dungeons](https://github.com/gommzystudio/lymmzy_wiki/wiki/Dungeons)**
+  * Your first dungeon
   * Play with friends
   * Dungeon Loot
   
