@@ -1,6 +1,6 @@
 # General
 
-### **Introducion**
+### **Introduction**
   
 
 ### **[Dungeons](https://github.com/gommzystudio/lymmzy_wiki/wiki/Dungeons)**
