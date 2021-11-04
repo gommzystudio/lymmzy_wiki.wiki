@@ -3,7 +3,7 @@
 ### **Introducion**
   
 
-### **Dungeon**
+### **[Dungeons](https://github.com/gommzystudio/lymmzy_wiki/wiki/Dungeons)**
   * Play with friends
   * Dungeon Loot
   
