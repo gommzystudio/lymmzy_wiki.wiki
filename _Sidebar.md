@@ -1,12 +1,10 @@
 # General
 
-### **Introduction**
+### **Introducion**
   
 
-### **[Dungeons](https://github.com/gommzystudio/lymmzy_wiki/wiki/Dungeons)**
-  * Your first dungeon
+### **Dungeon**
   * Play with friends
-  * Dungeon Loot
   
 
 
@@ -37,3 +35,6 @@
 * **Mescellaneous**
   * Mana
   * Land
+
+### **Clans**
+  * coming soon
