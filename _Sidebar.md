@@ -42,6 +42,5 @@
   * Land
 
 ### **Clans**
-  *[Overview](https://github.com/gommzystudio/lymmzy_wiki/wiki/Clans#overview)*
-  * **[[Home]]**
+  * **[[Overview]]**
 
