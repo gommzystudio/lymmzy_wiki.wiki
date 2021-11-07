@@ -3,7 +3,7 @@
 ### **Introducion**
 
 
-## **Rubies**
+### **Rubies**
   * How to get Rubies
   * redeeem rewards
   
