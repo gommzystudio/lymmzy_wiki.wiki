@@ -42,5 +42,5 @@
   * Land
 
 ### **Clans**
-  * **[[Overview]]**
+  * **[[Clans]]**
 
