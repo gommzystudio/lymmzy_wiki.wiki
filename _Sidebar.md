@@ -3,7 +3,7 @@
 ### **Introducion**
 
 
-### **Rubies**
+## **Rubies**
   * How to get Rubies
   * redeeem rewards
   
@@ -41,6 +41,5 @@
   * Mana
   * Land
 
-### **Clans**
-  * **[[Clans]]**
-
+### **[Clans](https://github.com/gommzystudio/lymmzy_wiki/wiki/Clans)**
+  **[Overview](https://github.com/gommzystudio/lymmzy_wiki/wiki/Clans#overview)**
